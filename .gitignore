@@ -1,0 +1,41 @@
+
+data/
+data/*/
+
+# Python编译缓存（自动生成，可再生，不同环境可能冲突）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# IDE/编辑器配置
+# VS Code配置（仅本地生效，协作时无需共享）
+.vscode/
+*.code-workspace
+# PyCharm配置
+.idea/
+*.iml
+*.iws
+*.ipr
+# 其他编辑器临时文件
+.sublime-project
+.sublime-workspace
+.atom/
+.nvim/
+*.swp
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# 日志/临时输出
+# 训练日志
+logs/
+*.log
+# 软件运行临时缓存
+.cache/
+.tensorboard/
